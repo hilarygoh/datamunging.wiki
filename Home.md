@@ -7,3 +7,6 @@ https://towardsdatascience.com/timeseries-data-munging-lagging-variables-that-ar
 
 https://towardsdatascience.com/time-series-nested-cross-validation-76adba623eb9
 When dealing with time series data, traditional cross-validation (like k-fold) should not be used
+
+https://towardsdatascience.com/time-series-analysis-and-climate-change-7bb4371021e
+data munging and FB prophet
